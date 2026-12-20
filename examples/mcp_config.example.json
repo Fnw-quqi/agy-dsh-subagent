@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "dsh-subagent": {
+      "command": "python3",
+      "args": [
+        "-u",
+        "/path/to/agy-dsh-subagent/dsh_subagent_mcp.py"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1",
+        "PATH": "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "tools": {
+        "dsh_list_models": {
+          "eager": true
+        },
+        "dsh_dispatch_subagents": {
+          "eager": true
+        },
+        "dsh_wait_jobs": {
+          "eager": true
+        }
+      }
+    }
+  }
+}

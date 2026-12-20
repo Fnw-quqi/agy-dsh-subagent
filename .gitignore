@@ -1,0 +1,33 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs & temporary files
+*.log
+.tmp/
+tmp/
+backups/
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+*.swp
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
